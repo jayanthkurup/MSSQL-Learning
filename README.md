@@ -8,3 +8,4 @@ Source materials for example published in Videos or used for Training.
 - [Ranking functions: ROW_NUMBER, RANK, DENSE_RANK and NTILE](sql-server-ranking-functions-row-number-rank-dense-rank-ntile/) (SQL Server 2008+ / Azure SQL)
 - [Indexing: clustered, nonclustered, key lookups and INCLUDE](sql-server-indexing-clustered-nonclustered-key-lookup-include/) (SQL Server 2008+ / Azure SQL)
 - [Date and time functions: CONVERT, FORMAT and sargable date filters](sql-server-date-functions-convert-format-sargable-dates/) (SQL Server 2008+ / Azure SQL)
+- [LAG and LEAD: comparing rows with their neighbours, FIRST_VALUE and LAST_VALUE](sql-server-lag-lead-first-value-last-value/) (SQL Server 2012+ / Azure SQL)
