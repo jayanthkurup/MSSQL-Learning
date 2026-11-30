@@ -3,7 +3,7 @@
              which adds rows with tied ORDER BY values together. Always write ROWS
              and give ORDER BY a unique tie-breaker.
    Requires: SQL Server 2012+ or Azure SQL.
-   Video:    3:28 Gotcha: the default RANGE frame
+   Video:    4:25 The trap: the default RANGE frame
 
    Run 01-setup-sample-data.sql first, in this same query window. */
 

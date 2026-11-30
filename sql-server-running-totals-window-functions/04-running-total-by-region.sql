@@ -1,7 +1,7 @@
 /* 04-running-total-by-region.sql
    Shows:    a running total that restarts for each group, using PARTITION BY.
    Requires: SQL Server 2012+ or Azure SQL (PARTITION BY + ORDER BY in OVER).
-   Video:    2:35 Running total per group: PARTITION BY
+   Video:    3:29 A running total per region: PARTITION BY
 
    Run 01-setup-sample-data.sql first, in this same query window. */
 

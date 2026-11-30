@@ -2,7 +2,7 @@
    Shows:    the demo table #Sales: 6 sales across 2 regions (East, West).
    Requires: SQL Server 2008+ for this file (date type, multi-row VALUES).
              The series as a whole needs SQL Server 2012+ or Azure SQL.
-   Video:    1:32 Demo table (#Sales)
+   Video:    1:14 The demo table (#Sales)
 
    Run this first. #Sales is a session temp table: run 02-06 in the SAME
    query window. It disappears when you close the session. */

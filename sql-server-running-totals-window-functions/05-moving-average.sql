@@ -1,7 +1,7 @@
 /* 05-moving-average.sql
    Shows:    a 3-row moving average with AVG() OVER (... ROWS BETWEEN 2 PRECEDING AND CURRENT ROW).
    Requires: SQL Server 2012+ or Azure SQL (ROWS BETWEEN ...).
-   Video:    3:00 Moving average: ROWS BETWEEN 2 PRECEDING
+   Video:    3:52 A 3-row moving average: ROWS BETWEEN 2 PRECEDING
 
    Run 01-setup-sample-data.sql first, in this same query window. */
 

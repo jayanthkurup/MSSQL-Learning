@@ -2,7 +2,7 @@
    Shows:    the pre-2012 running total: a correlated subquery that re-scans
              every earlier row for each row (cost grows roughly with n squared).
    Requires: any SQL Server version for this query.
-   Video:    0:57 The old way: correlated subquery
+   Video:    1:39 The old way: a correlated subquery
 
    Run 01-setup-sample-data.sql first, in this same query window. */
 
