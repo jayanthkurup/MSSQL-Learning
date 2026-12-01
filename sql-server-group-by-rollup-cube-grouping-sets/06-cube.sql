@@ -1,7 +1,7 @@
 /* 06-cube.sql
    Shows:    GROUP BY CUBE: every combination, adds per-product totals.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    3:08
+   Video:    4:02
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

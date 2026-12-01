@@ -1,7 +1,7 @@
 /* 08-grouping-labels.sql
    Shows:    GROUPING() / GROUPING_ID() to label total rows.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    4:04
+   Video:    4:49
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

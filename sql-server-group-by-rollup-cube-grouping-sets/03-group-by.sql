@@ -1,7 +1,7 @@
 /* 03-group-by.sql
    Shows:    GROUP BY Region, Product with COUNT(*) and SUM().
    Requires: any version (series: SQL Server 2008+ or Azure SQL)
-   Video:    1:45
+   Video:    2:37
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

@@ -1,7 +1,7 @@
 /* 05-rollup.sql
    Shows:    GROUP BY ROLLUP: per-region subtotals + grand total.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    2:36
+   Video:    3:32
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

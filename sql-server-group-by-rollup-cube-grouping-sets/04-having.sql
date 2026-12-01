@@ -1,7 +1,7 @@
 /* 04-having.sql
    Shows:    HAVING filters groups; WHERE filters rows.
    Requires: any version (series: SQL Server 2008+ or Azure SQL)
-   Video:    2:14
+   Video:    3:05
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

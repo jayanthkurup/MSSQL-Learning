@@ -1,7 +1,7 @@
 /* 07-grouping-sets.sql
    Shows:    GROUP BY GROUPING SETS: only the totals you list.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    3:38
+   Video:    4:28
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

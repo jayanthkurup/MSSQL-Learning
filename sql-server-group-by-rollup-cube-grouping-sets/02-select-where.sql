@@ -1,7 +1,7 @@
 /* 02-select-where.sql
    Shows:    SELECT + WHERE with a half-open date range (2025 only).
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    1:15
+   Video:    2:00
 
    Run 01-setup-sample-data.sql first, in the same query window. */
 

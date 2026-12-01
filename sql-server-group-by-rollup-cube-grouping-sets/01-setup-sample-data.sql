@@ -1,7 +1,7 @@
 /* 01-setup-sample-data.sql
    Shows:    the demo table #Sales: 9 sales, 2 regions, 2 products, 2024-2025.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    0:48
+   Video:    1:30
 
    Run this first. #Sales is a session temp table: run 02-08 in the
    SAME query window. It disappears when you close the session. */
