@@ -1,7 +1,7 @@
 /* 09-ignore-nulls.sql
    Shows:    SQL Server 2022: IGNORE NULLS in LAG and LAST_VALUE (fill a missing reading).
    Requires: SQL Server 2022+, or Azure SQL Database / Managed Instance
-   Video:    9:25
+   Video:    9:38
 
    Standalone: uses its own table variable.
    Expected results are in the comments. */
