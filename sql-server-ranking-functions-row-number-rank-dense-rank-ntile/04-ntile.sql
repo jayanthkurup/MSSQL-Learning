@@ -1,7 +1,7 @@
 /* 04-ntile.sql
    Shows:    NTILE(4): split the field into 4 equal heats.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    2:28
+   Video:    3:17
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

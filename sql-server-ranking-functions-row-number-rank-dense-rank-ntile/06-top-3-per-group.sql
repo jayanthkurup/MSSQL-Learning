@@ -1,7 +1,7 @@
 /* 06-top-3-per-group.sql
    Shows:    Top 3 per group: rank in a CTE, then filter (ties share the podium).
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    3:19
+   Video:    4:07
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

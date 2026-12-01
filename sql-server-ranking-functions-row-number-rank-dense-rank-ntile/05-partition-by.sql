@@ -1,7 +1,7 @@
 /* 05-partition-by.sql
    Shows:    PARTITION BY: a separate ranking per age group.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    2:54
+   Video:    3:44
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

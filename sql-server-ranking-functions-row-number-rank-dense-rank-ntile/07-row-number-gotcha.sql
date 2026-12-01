@@ -1,7 +1,7 @@
 /* 07-row-number-gotcha.sql
    Shows:    Gotcha: ROW_NUMBER with a non-unique ORDER BY is non-deterministic.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    3:55
+   Video:    4:45
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

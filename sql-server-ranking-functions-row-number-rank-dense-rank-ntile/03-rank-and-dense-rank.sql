@@ -1,7 +1,7 @@
 /* 03-rank-and-dense-rank.sql
    Shows:    RANK (1, 1, 3) vs DENSE_RANK (1, 1, 2) on the same ties.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    1:52
+   Video:    2:44
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

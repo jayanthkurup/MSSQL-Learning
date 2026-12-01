@@ -1,7 +1,7 @@
 /* 02-row-number.sql
    Shows:    ROW_NUMBER: a unique place per row; RunnerID breaks the tie.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    1:23
+   Video:    2:13
 
    Run 01-setup-race-results.sql first, in the same query window. */
 

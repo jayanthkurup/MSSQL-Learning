@@ -1,7 +1,7 @@
 /* 01-setup-race-results.sql
    Shows:    the demo table #Results: 8 runners, 2 age groups, 2 ties.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    0:54
+   Video:    1:11
 
    Run this first. #Results is a session temp table: run 02-07 in the
    SAME query window. It disappears when you close the session. */
