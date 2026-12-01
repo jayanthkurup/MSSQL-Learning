@@ -1,7 +1,7 @@
 /* 01-setup-orders.sql
    Shows:    the demo table #Orders: 100,000 orders, 1,000 customers; turns on STATISTICS IO.
    Requires: SQL Server 2008+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    0:52
+   Video:    1:19
 
    Run this first. #Orders is a session temp table: run 02-04 in the
    SAME query window. It disappears when you close the session. */

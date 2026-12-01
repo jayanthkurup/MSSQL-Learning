@@ -1,7 +1,7 @@
 /* 04-covering-index-include.sql
    Shows:    INCLUDE makes it covering: Index Seek only, no lookups, no sort.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    3:02
+   Video:    3:20
 
    Run 01-setup-orders.sql first, in the same query window. */
 

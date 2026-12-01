@@ -1,7 +1,7 @@
 /* 03-nonclustered-key-lookup.sql
    Shows:    a nonclustered index: Index Seek plus a Key Lookup per row.
    Requires: SQL Server 2005+ (series: SQL Server 2008+ or Azure SQL)
-   Video:    2:00
+   Video:    2:49
 
    Run 01-setup-orders.sql first, in the same query window. */
 
