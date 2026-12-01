@@ -33,7 +33,7 @@ The demo uses a 9-row temp table, so no database setup is needed and nothing is 
 | [`07-grouping-sets.sql`](07-grouping-sets.sql) | GROUP BY GROUPING SETS: only the totals you list | 2008 | 4:28 |
 | [`08-grouping-labels.sql`](08-grouping-labels.sql) | GROUPING() / GROUPING_ID() to label total rows | 2008 | 4:49 |
 
-Video chapters: 0:00 Intro · 0:10 Overview · 0:37 An expense report: lines, subtotals, a total · 1:01 How SQL Server processes a query · 1:30 The demo table (#Sales) · 2:00 WHERE with a half-open date range · 2:37 GROUP BY: one row per group · 3:05 HAVING: filter the groups · 3:32 ROLLUP: subtotals and a grand total · 4:02 CUBE: every combination · 4:28 GROUPING SETS: only the totals you list · 4:49 The trap: which NULL is a total? · 5:29 Advanced: ROLLUP and CUBE as grouping sets · 6:15 Advanced: performance (real plans) · 6:53 Advanced: versions and WITH ROLLUP · 7:17 Common mistakes · 7:54 Recap
+Video chapters: 0:00 Intro · 0:10 Overview · 0:37 An expense report: lines, subtotals, a total · 1:01 How SQL Server processes a query · 1:30 The demo table (#Sales) · 2:00 WHERE with a half-open date range · 2:37 GROUP BY: one row per group · 3:05 HAVING: filter the groups · 3:32 ROLLUP: subtotals and a grand total · 4:02 CUBE: every combination · 4:28 GROUPING SETS: only the totals you list · 4:49 The trap: which NULL is a total? · 5:31 Advanced: ROLLUP and CUBE as grouping sets · 6:16 Advanced: performance (real plans) · 6:55 Advanced: versions and WITH ROLLUP · 7:19 Common mistakes · 7:56 Recap
 
 ## License
 
