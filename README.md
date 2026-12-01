@@ -10,3 +10,4 @@ Source materials for example published in Videos or used for Training.
 - [Date and time functions: CONVERT, FORMAT and sargable date filters](sql-server-date-functions-convert-format-sargable-dates/) (SQL Server 2008+ / Azure SQL)
 - [LAG and LEAD: comparing rows with their neighbours, FIRST_VALUE and LAST_VALUE](sql-server-lag-lead-first-value-last-value/) (SQL Server 2012+ / Azure SQL)
 - [JOINs and NULLs: missing rows, NOT EXISTS vs NOT IN, CROSS APPLY](sql-server-joins-nulls-not-exists-cross-apply/) (SQL Server 2008+ / Azure SQL)
+- [Recursive CTEs: walking hierarchies, MAXRECURSION and cycle detection](sql-server-recursive-cte-hierarchy-maxrecursion/) (SQL Server 2008+ / Azure SQL)
