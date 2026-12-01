@@ -12,3 +12,4 @@ Source materials for example published in Videos or used for Training.
 - [JOINs and NULLs: missing rows, NOT EXISTS vs NOT IN, CROSS APPLY](sql-server-joins-nulls-not-exists-cross-apply/) (SQL Server 2008+ / Azure SQL)
 - [Recursive CTEs: walking hierarchies, MAXRECURSION and cycle detection](sql-server-recursive-cte-hierarchy-maxrecursion/) (SQL Server 2008+ / Azure SQL)
 - [Transactions and locking: blocking, NOLOCK and READ COMMITTED SNAPSHOT](sql-server-blocking-locking-nolock-read-committed-snapshot/) (SQL Server 2008+ / Azure SQL)
+- [Normalization: 1NF, 2NF, 3NF and when to denormalize](sql-server-normalization-1nf-2nf-3nf-denormalization/) (SQL Server 2008+ / Azure SQL)
