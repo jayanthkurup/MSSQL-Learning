@@ -1,7 +1,7 @@
 /* 05-datetrunc-date-bucket.sql
    Shows:    DATETRUNC and DATE_BUCKET: round dates down to a part or a bucket.
    Requires: SQL Server 2022+, or Azure SQL Database / Managed Instance
-   Video:    2:30
+   Video:    3:16
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

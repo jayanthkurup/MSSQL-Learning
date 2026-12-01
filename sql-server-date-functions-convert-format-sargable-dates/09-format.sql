@@ -1,7 +1,7 @@
 /* 09-format.sql
    Shows:    FORMAT with .NET patterns and cultures, and the MM / mm trap.
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    4:22
+   Video:    5:27
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

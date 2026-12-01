@@ -1,7 +1,7 @@
 /* 01-current-date-and-time.sql
    Shows:    the clock: GETDATE, SYSDATETIME, GETUTCDATE, SYSUTCDATETIME, SYSDATETIMEOFFSET, CURRENT_TIMESTAMP (and CURRENT_DATE, 2025+).
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    0:23
+   Video:    1:19
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

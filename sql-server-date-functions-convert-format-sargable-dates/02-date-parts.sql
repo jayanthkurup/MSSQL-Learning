@@ -1,7 +1,7 @@
 /* 02-date-parts.sql
    Shows:    YEAR, MONTH, DAY, DATEPART, DATENAME, and how SET DATEFIRST changes the weekday number.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    0:49
+   Video:    1:55
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

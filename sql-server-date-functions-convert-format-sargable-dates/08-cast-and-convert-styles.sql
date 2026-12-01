@@ -1,7 +1,7 @@
 /* 08-cast-and-convert-styles.sql
    Shows:    CAST, and CONVERT with style codes (101, 103, 23, 112, 120, 126 and more).
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    3:42
+   Video:    4:46
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

@@ -1,7 +1,7 @@
 /* 10-sargable-date-filters.sql
    Shows:    YEAR()/MONTH() in WHERE vs a half-open range (index scan vs seek), and why not BETWEEN.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    4:55
+   Video:    6:03
 
    Uses a session temp table (#Orders): run the whole file in one
    query window.

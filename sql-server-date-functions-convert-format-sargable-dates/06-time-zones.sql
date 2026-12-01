@@ -1,7 +1,7 @@
 /* 06-time-zones.sql
    Shows:    AT TIME ZONE (with daylight saving), TODATETIMEOFFSET, SWITCHOFFSET, sys.time_zone_info.
    Requires: SQL Server 2016+, or Azure SQL Database / Managed Instance
-   Video:    3:06
+   Video:    3:46
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

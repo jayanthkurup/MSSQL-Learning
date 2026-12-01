@@ -1,7 +1,7 @@
 /* 04-build-dates-from-parts.sql
    Shows:    DATEFROMPARTS and the other *FROMPARTS functions.
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    2:30
+   Video:    3:16
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

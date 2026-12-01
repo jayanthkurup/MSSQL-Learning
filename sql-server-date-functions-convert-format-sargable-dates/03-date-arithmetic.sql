@@ -1,7 +1,7 @@
 /* 03-date-arithmetic.sql
    Shows:    DATEADD, DATEDIFF (counts boundaries), EOMONTH, and DATEDIFF_BIG (2016+).
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    1:41
+   Video:    2:32
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */

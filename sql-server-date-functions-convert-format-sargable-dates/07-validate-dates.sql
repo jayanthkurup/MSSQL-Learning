@@ -1,7 +1,7 @@
 /* 07-validate-dates.sql
    Shows:    why to avoid ISDATE, and TRY_CONVERT / TRY_CAST / TRY_PARSE instead.
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    3:06
+   Video:    4:15
 
    Standalone: each batch declares the variables it uses.
    Expected results are in the comments (default us_english language). */
