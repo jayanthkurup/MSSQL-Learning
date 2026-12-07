@@ -14,3 +14,4 @@ Source materials for example published in Videos or used for Training.
 - [Transactions and locking: blocking, NOLOCK and READ COMMITTED SNAPSHOT](sql-server-blocking-locking-nolock-read-committed-snapshot/) (SQL Server 2008+ / Azure SQL)
 - [Normalization: 1NF, 2NF, 3NF and when to denormalize](sql-server-normalization-1nf-2nf-3nf-denormalization/) (SQL Server 2008+ / Azure SQL)
 - [Constraints: PRIMARY KEY, FOREIGN KEY, CHECK, UNIQUE and DEFAULT](sql-server-constraints-primary-foreign-key-check-unique-default/) (SQL Server 2008+ / Azure SQL)
+- [Error handling: TRY...CATCH, XACT_ABORT, XACT_STATE and THROW](sql-server-error-handling-try-catch-xact-abort-throw/) (SQL Server 2012+ / Azure SQL)
