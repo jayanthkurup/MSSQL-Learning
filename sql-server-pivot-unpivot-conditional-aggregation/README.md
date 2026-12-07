@@ -5,7 +5,7 @@ Server**: turning rows into columns and back, the PIVOT trap of extra grouping c
 `SUM(CASE ...)` as the often clearer alternative, how UNPIVOT drops NULLs (and how CROSS APPLY with
 VALUES keeps them), and the fixed column list.
 
-Watch the video: https://www.youtube.com/playlist?list=PLFLWKn74Ke8dMer9p8g7Ij95Y_0u3to6M (series playlist; the direct link is added once the video is public)
+Watch the video: https://youtu.be/nSGKbSuuAIc
 
 ## Requirements
 

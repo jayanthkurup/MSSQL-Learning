@@ -5,7 +5,7 @@ primary keys, foreign keys with ON DELETE CASCADE, CHECK, UNIQUE and DEFAULT, on
 tables from episode 10, plus two gotchas (CHECK lets NULL through; UNIQUE allows one NULL) and
 trusted vs untrusted constraints.
 
-Watch the video: https://www.youtube.com/playlist?list=PLFLWKn74Ke8dMer9p8g7Ij95Y_0u3to6M (series playlist; the direct link is added once the video is public)
+Watch the video: https://youtu.be/gj07Ni3BoxU
 
 ## Requirements
 

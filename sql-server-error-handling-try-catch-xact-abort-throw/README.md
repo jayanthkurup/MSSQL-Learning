@@ -5,7 +5,7 @@ why an error can leave half your work committed, SET XACT_ABORT ON, TRY...CATCH,
 and THROW versus RAISERROR, ending with a pattern that leaves nothing half saved and no
 transaction open.
 
-Watch the video: https://www.youtube.com/playlist?list=PLFLWKn74Ke8dMer9p8g7Ij95Y_0u3to6M (series playlist; the direct link is added once the video is public)
+Watch the video: https://youtu.be/52FhPBPvBg0
 
 ## Requirements
 

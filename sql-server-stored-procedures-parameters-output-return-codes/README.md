@@ -4,7 +4,7 @@ Companion scripts for a video on **stored procedures in SQL Server**: parameters
 defaults, SET NOCOUNT ON, OUTPUT parameters, return codes, and episode 12's error-handling pattern
 (XACT_ABORT, TRY...CATCH, THROW) inside a procedure.
 
-Watch the video: https://www.youtube.com/playlist?list=PLFLWKn74Ke8dMer9p8g7Ij95Y_0u3to6M (series playlist; the direct link is added once the video is public)
+Watch the video: https://youtu.be/A846nbuF6ZE
 
 ## Requirements
 

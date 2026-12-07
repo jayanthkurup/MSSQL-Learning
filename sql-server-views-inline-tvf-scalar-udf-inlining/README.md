@@ -5,7 +5,7 @@ functions in SQL Server**: three ways to reuse query logic, why a scalar functio
 `SELECT` can be slow (once per row, and a serial plan), SQL Server 2019's scalar UDF inlining and
 when it doesn't apply, and an inline TVF with `CROSS APPLY` as the fix that works on every version.
 
-Watch the video: https://www.youtube.com/playlist?list=PLFLWKn74Ke8dMer9p8g7Ij95Y_0u3to6M (series playlist; the direct link is added once the video is public)
+Watch the video: https://youtu.be/Vyiy4QzQ3qQ
 
 ## Requirements
 
