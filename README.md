@@ -19,3 +19,4 @@ Source materials for example published in Videos or used for Training.
 - [PIVOT, UNPIVOT and conditional aggregation](sql-server-pivot-unpivot-conditional-aggregation/) (SQL Server 2008+ / Azure SQL)
 - [Views, inline table-valued functions and scalar UDF inlining](sql-server-views-inline-tvf-scalar-udf-inlining/) (SQL Server 2016 SP1+ / Azure SQL)
 - [The OUTPUT clause: inserted, deleted and new identity values](sql-server-output-clause-inserted-deleted-identity/) (SQL Server 2008+ / Azure SQL)
+- [Dynamic SQL done safely: sp_executesql, QUOTENAME and SQL injection](sql-server-dynamic-sql-sp-executesql-quotename-injection/) (SQL Server 2016+ / Azure SQL)
