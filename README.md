@@ -21,3 +21,4 @@ Source materials for example published in Videos or used for Training.
 - [The OUTPUT clause: inserted, deleted and new identity values](sql-server-output-clause-inserted-deleted-identity/) (SQL Server 2008+ / Azure SQL)
 - [Dynamic SQL done safely: sp_executesql, QUOTENAME and SQL injection](sql-server-dynamic-sql-sp-executesql-quotename-injection/) (SQL Server 2016+ / Azure SQL)
 - [Parameter sniffing: RECOMPILE and OPTIMIZE FOR](sql-server-parameter-sniffing-recompile-optimize-for/) (SQL Server 2016 SP1+ / Azure SQL)
+- [CTE, derived table, temp table or table variable](sql-server-cte-derived-table-temp-table-table-variable/) (SQL Server 2016 SP1+ / Azure SQL)
