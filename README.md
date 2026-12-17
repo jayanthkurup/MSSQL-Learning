@@ -27,3 +27,4 @@ Source materials for example published in Videos or used for Training.
 - [JSON: JSON_VALUE, OPENJSON and FOR JSON](sql-server-json-openjson-json-value-for-json/) (SQL Server 2016+ / Azure SQL)
 - [Paging: OFFSET FETCH vs keyset](sql-server-paging-offset-fetch-vs-keyset/) (SQL Server 2016+ / Azure SQL)
 - [Gaps and islands](sql-server-gaps-and-islands/) (SQL Server 2016+ / Azure SQL)
+- [Find and delete duplicate rows](sql-server-find-and-delete-duplicates/) (SQL Server 2016+ / Azure SQL)
