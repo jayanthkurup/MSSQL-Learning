@@ -27,6 +27,7 @@ Source materials for example published in Videos or used for Training.
 - [UNION, UNION ALL, INTERSECT and EXCEPT](sql-server-set-operators-union-intersect-except/) (SQL Server 2016+ / Azure SQL)
 - [NULL handling: ISNULL, COALESCE and NULLIF](sql-server-null-isnull-coalesce-nullif/) (SQL Server 2016+ / Azure SQL)
 - [CASE, IIF and CHOOSE](sql-server-case-iif-choose/) (SQL Server 2016+ / Azure SQL)
+- [Data types and implicit conversion](sql-server-implicit-conversion-varchar-nvarchar/) (SQL Server 2016+ / Azure SQL)
 - [STRING_AGG, STRING_SPLIT, CONCAT_WS and TRIM](sql-server-string-agg-string-split-concat-ws/) (SQL Server 2017+ / Azure SQL)
 - [JSON: JSON_VALUE, OPENJSON and FOR JSON](sql-server-json-openjson-json-value-for-json/) (SQL Server 2016+ / Azure SQL)
 - [Paging: OFFSET FETCH vs keyset](sql-server-paging-offset-fetch-vs-keyset/) (SQL Server 2016+ / Azure SQL)
