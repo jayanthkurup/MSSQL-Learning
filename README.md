@@ -25,3 +25,4 @@ Source materials for example published in Videos or used for Training.
 - [EXISTS vs IN vs JOIN, and the NOT IN NULL trap](sql-server-exists-vs-in-vs-join-not-in-null/) (SQL Server 2016+ / Azure SQL)
 - [STRING_AGG, STRING_SPLIT, CONCAT_WS and TRIM](sql-server-string-agg-string-split-concat-ws/) (SQL Server 2017+ / Azure SQL)
 - [JSON: JSON_VALUE, OPENJSON and FOR JSON](sql-server-json-openjson-json-value-for-json/) (SQL Server 2016+ / Azure SQL)
+- [Paging: OFFSET FETCH vs keyset](sql-server-paging-offset-fetch-vs-keyset/) (SQL Server 2016+ / Azure SQL)
