@@ -24,3 +24,4 @@ Source materials for example published in Videos or used for Training.
 - [CTE, derived table, temp table or table variable](sql-server-cte-derived-table-temp-table-table-variable/) (SQL Server 2016 SP1+ / Azure SQL)
 - [EXISTS vs IN vs JOIN, and the NOT IN NULL trap](sql-server-exists-vs-in-vs-join-not-in-null/) (SQL Server 2016+ / Azure SQL)
 - [STRING_AGG, STRING_SPLIT, CONCAT_WS and TRIM](sql-server-string-agg-string-split-concat-ws/) (SQL Server 2017+ / Azure SQL)
+- [JSON: JSON_VALUE, OPENJSON and FOR JSON](sql-server-json-openjson-json-value-for-json/) (SQL Server 2016+ / Azure SQL)
