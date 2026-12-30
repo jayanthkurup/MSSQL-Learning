@@ -4,7 +4,7 @@ Companion scripts for a video on **stored procedures in SQL Server**: parameters
 defaults, SET NOCOUNT ON, OUTPUT parameters, return codes, and episode 12's error-handling pattern
 (XACT_ABORT, TRY...CATCH, THROW) inside a procedure.
 
-Watch the video: https://youtu.be/A846nbuF6ZE
+Watch the video: https://youtu.be/xeuNu7dPedo
 
 ## Requirements
 
@@ -24,15 +24,15 @@ episodes' scripts first.
 
 | Script | What it shows | Min. version | Video |
 |--------|---------------|--------------|-------|
-| [`01-setup-orders.sql`](01-setup-orders.sql) | the bakery's Orders and OrderLines, and order 1001 with three lines | 2008 | 1:30 |
-| [`02-first-procedure.sql`](02-first-procedure.sql) | CREATE OR ALTER PROCEDURE with a parameter, a default and SET NOCOUNT ON | 2016 SP1 | 1:56 |
-| [`03-calling-with-parameters.sql`](03-calling-with-parameters.sql) | EXEC with named parameters, a default, and by position | 2008 | 2:31 |
-| [`04-addorder-output-return.sql`](04-addorder-output-return.sql) | a procedure with an OUTPUT parameter, return codes and episode 12's error-handling pattern | 2016 SP1 | 3:53 |
-| [`05-return-code-and-output.sql`](05-return-code-and-output.sql) | capture the return code and the OUTPUT value at the call | 2008 | 4:53 |
-| [`06-when-it-fails.sql`](06-when-it-fails.sql) | the error reaches the caller's TRY...CATCH; nothing is half saved | 2008 | 5:59 |
-| [`07-cleanup.sql`](07-cleanup.sql) | delete the test order (commented drops for the procedures and tables) | 2008 | 6:31 |
+| [`01-setup-orders.sql`](01-setup-orders.sql) | the bakery's Orders and OrderLines, and order 1001 with three lines | 2008 | 1:17 |
+| [`02-first-procedure.sql`](02-first-procedure.sql) | CREATE OR ALTER PROCEDURE with a parameter, a default and SET NOCOUNT ON | 2016 SP1 | 1:41 |
+| [`03-calling-with-parameters.sql`](03-calling-with-parameters.sql) | EXEC with named parameters, a default, and by position | 2008 | 2:10 |
+| [`04-addorder-output-return.sql`](04-addorder-output-return.sql) | a procedure with an OUTPUT parameter, return codes and episode 12's error-handling pattern | 2016 SP1 | 3:28 |
+| [`05-return-code-and-output.sql`](05-return-code-and-output.sql) | capture the return code and the OUTPUT value at the call | 2008 | 4:26 |
+| [`06-when-it-fails.sql`](06-when-it-fails.sql) | the error reaches the caller's TRY...CATCH; nothing is half saved | 2008 | 5:26 |
+| [`07-cleanup.sql`](07-cleanup.sql) | delete the test order (commented drops for the procedures and tables) | 2008 | 5:55 |
 
-Video chapters: 0:00 Intro · 0:10 Overview · 0:56 Why a procedure? · 1:30 The demo: the bakery's orders · 1:56 GetOrderLines: parameters and a default · 2:31 Calling it: named, with a default · 2:57 @MinQty = 2, then by position · 3:26 SET NOCOUNT ON · 3:53 AddOrder: OUTPUT and a return code · 4:21 AddOrder: episode 12's pattern inside · 4:53 The caller: return code and OUTPUT · 5:17 The trap: the same order again · 5:59 When it fails · 6:31 Nothing half saved · 6:53 Advanced: plan reuse and versions · 7:34 Common mistakes · 8:03 Recap
+Video chapters: 0:00 Intro · 0:10 Overview · 0:49 Why a procedure? · 1:17 The demo: the bakery's orders · 1:41 GetOrderLines: parameters and a default · 2:10 Calling it: named, with a default · 2:35 @MinQty = 2, then by position · 3:02 SET NOCOUNT ON · 3:28 AddOrder: OUTPUT and a return code · 3:58 AddOrder: episode 12's pattern inside · 4:26 The caller: return code and OUTPUT · 4:49 The trap: the same order again · 5:26 When it fails · 5:55 Nothing half saved · 6:14 Advanced: plan reuse and versions · 6:52 Common mistakes · 7:19 Recap
 
 ## License
 

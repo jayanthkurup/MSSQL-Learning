@@ -1,7 +1,7 @@
 /* 01-setup-orders.sql
    Shows:    the bakery's Orders and OrderLines, and order 1001 with three lines.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:30
+   Video:    1:17
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

@@ -1,7 +1,7 @@
 /* 03-calling-with-parameters.sql
    Shows:    EXEC with named parameters, a default, and by position.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    2:31
+   Video:    2:10
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

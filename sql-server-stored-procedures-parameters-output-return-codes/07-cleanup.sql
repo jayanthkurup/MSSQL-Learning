@@ -1,7 +1,7 @@
 /* 07-cleanup.sql
    Shows:    delete the test order (commented drops for the procedures and tables).
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    6:31
+   Video:    5:55
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

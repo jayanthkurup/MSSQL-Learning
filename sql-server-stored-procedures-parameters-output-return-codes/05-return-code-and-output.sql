@@ -1,7 +1,7 @@
 /* 05-return-code-and-output.sql
    Shows:    capture the return code and the OUTPUT value at the call.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    4:53
+   Video:    4:26
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

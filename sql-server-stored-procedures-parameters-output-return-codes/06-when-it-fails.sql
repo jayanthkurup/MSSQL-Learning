@@ -1,7 +1,7 @@
 /* 06-when-it-fails.sql
    Shows:    the error reaches the caller's TRY...CATCH; nothing is half saved.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    5:59
+   Video:    5:26
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

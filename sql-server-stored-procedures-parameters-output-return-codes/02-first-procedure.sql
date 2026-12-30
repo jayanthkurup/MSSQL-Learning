@@ -1,7 +1,7 @@
 /* 02-first-procedure.sql
    Shows:    CREATE OR ALTER PROCEDURE with a parameter, a default and SET NOCOUNT ON.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    1:56
+   Video:    1:41
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.

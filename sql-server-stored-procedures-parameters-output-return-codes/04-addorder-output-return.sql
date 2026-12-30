@@ -1,7 +1,7 @@
 /* 04-addorder-output-return.sql
    Shows:    a procedure with an OUTPUT parameter, return codes and episode 12's error-handling pattern.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    3:53
+   Video:    3:28
 
    Run the scripts in order, in a test database. One call in 06 fails
    ON PURPOSE; the comment above it says which error to expect.
