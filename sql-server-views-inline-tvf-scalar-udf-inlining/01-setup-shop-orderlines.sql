@@ -1,7 +1,7 @@
 /* 01-setup-shop-orderlines.sql
    Shows:    the Shop schema and six order lines (drops only Shop's own objects).
    Requires: SQL Server 2016+, or Azure SQL Database / Managed Instance
-   Video:    1:28
+   Video:    1:18
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

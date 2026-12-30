@@ -1,7 +1,7 @@
 /* 04-scalar-udf.sql
    Shows:    a scalar function in SELECT.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    2:52
+   Video:    2:34
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

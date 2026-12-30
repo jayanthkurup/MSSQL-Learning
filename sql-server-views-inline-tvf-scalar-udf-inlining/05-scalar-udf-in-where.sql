@@ -1,7 +1,7 @@
 /* 05-scalar-udf-in-where.sql
    Shows:    the same function in WHERE: called once for every row.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    3:22
+   Video:    3:02
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

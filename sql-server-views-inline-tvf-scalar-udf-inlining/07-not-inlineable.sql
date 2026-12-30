@@ -1,7 +1,7 @@
 /* 07-not-inlineable.sql
    Shows:    GETDATE() inside a function blocks inlining (is_inlineable = 0).
    Requires: SQL Server 2019+, or Azure SQL Database / Managed Instance
-   Video:    4:30
+   Video:    4:01
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

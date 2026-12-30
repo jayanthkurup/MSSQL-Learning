@@ -1,7 +1,7 @@
 /* 08-inline-tvf-fix.sql
    Shows:    the fix on every version: an inline TVF called with CROSS APPLY.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    4:56
+   Video:    4:27
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

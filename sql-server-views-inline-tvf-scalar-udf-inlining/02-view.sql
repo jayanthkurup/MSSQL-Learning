@@ -1,7 +1,7 @@
 /* 02-view.sql
    Shows:    CREATE OR ALTER VIEW, then query it like a table.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    1:53
+   Video:    1:40
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

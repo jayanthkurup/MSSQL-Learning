@@ -1,7 +1,7 @@
 /* 06-is-inlineable.sql
    Shows:    sys.sql_modules.is_inlineable: can SQL Server 2019 inline the function?.
    Requires: SQL Server 2019+, or Azure SQL Database / Managed Instance
-   Video:    3:57
+   Video:    3:32
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.

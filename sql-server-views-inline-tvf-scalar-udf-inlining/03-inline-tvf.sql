@@ -1,7 +1,7 @@
 /* 03-inline-tvf.sql
    Shows:    an inline table-valued function: a view with parameters.
    Requires: SQL Server 2016 SP1+, or Azure SQL Database / Managed Instance
-   Video:    2:22
+   Video:    2:07
 
    Run the scripts in order, in a test database. Everything is in
    the Shop schema; 01 rebuilds it, so you can start again any time.
