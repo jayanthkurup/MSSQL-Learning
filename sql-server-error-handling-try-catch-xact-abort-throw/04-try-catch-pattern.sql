@@ -1,7 +1,7 @@
 /* 04-try-catch-pattern.sql
    Shows:    the pattern: XACT_ABORT ON + TRY...CATCH + XACT_STATE() + THROW; nothing left open.
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    3:17
+   Video:    2:47
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.

@@ -1,7 +1,7 @@
 /* 03-xact-abort-on.sql
    Shows:    SET XACT_ABORT ON: any error rolls back the whole transaction.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    2:45
+   Video:    2:21
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.

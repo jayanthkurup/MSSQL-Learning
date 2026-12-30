@@ -1,7 +1,7 @@
 /* 01-setup-orders.sql
    Shows:    the bakery's Orders and OrderLines, with the CHECK (Qty > 0) from episode 11.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:24
+   Video:    1:12
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.

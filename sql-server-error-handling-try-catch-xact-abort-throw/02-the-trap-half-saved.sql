@@ -1,7 +1,7 @@
 /* 02-the-trap-half-saved.sql
    Shows:    the trap: with XACT_ABORT OFF an error stops one statement, and COMMIT keeps half an order.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:54
+   Video:    1:36
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.

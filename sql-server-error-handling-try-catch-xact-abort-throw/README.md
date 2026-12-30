@@ -5,7 +5,7 @@ why an error can leave half your work committed, SET XACT_ABORT ON, TRY...CATCH,
 and THROW versus RAISERROR, ending with a pattern that leaves nothing half saved and no
 transaction open.
 
-Watch the video: https://youtu.be/52FhPBPvBg0
+Watch the video: https://youtu.be/uKUDObKipns
 
 ## Requirements
 
@@ -24,14 +24,14 @@ create two real tables in a schema called `Bakery`. `01` rebuilds them (and drop
 
 | Script | What it shows | Min. version | Video |
 |--------|---------------|--------------|-------|
-| [`01-setup-orders.sql`](01-setup-orders.sql) | the bakery's Orders and OrderLines, with the CHECK (Qty > 0) from episode 11 | 2008 | 1:24 |
-| [`02-the-trap-half-saved.sql`](02-the-trap-half-saved.sql) | the trap: with XACT_ABORT OFF an error stops one statement, and COMMIT keeps half an order | 2008 | 1:54 |
-| [`03-xact-abort-on.sql`](03-xact-abort-on.sql) | SET XACT_ABORT ON: any error rolls back the whole transaction | 2008 | 2:45 |
-| [`04-try-catch-pattern.sql`](04-try-catch-pattern.sql) | the pattern: XACT_ABORT ON + TRY...CATCH + XACT_STATE() + THROW; nothing left open | 2012 | 3:17 |
-| [`05-throw-vs-raiserror.sql`](05-throw-vs-raiserror.sql) | THROW re-raises the original error, RAISERROR doesn't; raising your own errors | 2012 | 4:55 |
-| [`06-cleanup.sql`](06-cleanup.sql) | delete the half-saved order and reset XACT_ABORT | 2008 | 5:55 |
+| [`01-setup-orders.sql`](01-setup-orders.sql) | the bakery's Orders and OrderLines, with the CHECK (Qty > 0) from episode 11 | 2008 | 1:12 |
+| [`02-the-trap-half-saved.sql`](02-the-trap-half-saved.sql) | the trap: with XACT_ABORT OFF an error stops one statement, and COMMIT keeps half an order | 2008 | 1:36 |
+| [`03-xact-abort-on.sql`](03-xact-abort-on.sql) | SET XACT_ABORT ON: any error rolls back the whole transaction | 2008 | 2:21 |
+| [`04-try-catch-pattern.sql`](04-try-catch-pattern.sql) | the pattern: XACT_ABORT ON + TRY...CATCH + XACT_STATE() + THROW; nothing left open | 2012 | 2:47 |
+| [`05-throw-vs-raiserror.sql`](05-throw-vs-raiserror.sql) | THROW re-raises the original error, RAISERROR doesn't; raising your own errors | 2012 | 4:11 |
+| [`06-cleanup.sql`](06-cleanup.sql) | delete the half-saved order and reset XACT_ABORT | 2008 | 5:05 |
 
-Video chapters: 0:00 Intro · 0:10 Overview · 0:54 All or nothing · 1:24 The demo: orders with a CHECK · 1:54 The trap: XACT_ABORT OFF · 2:23 Half an order was saved · 2:45 SET XACT_ABORT ON · 3:17 The pattern: TRY, CATCH, THROW · 3:57 Nothing left behind · 4:22 XACT_STATE values · 4:55 Trap 2: re-raising with RAISERROR · 5:22 THROW re-raises the original · 5:55 Your own errors · 6:26 Advanced: limits and retries · 7:14 Advanced: versions · 7:46 Common mistakes · 8:14 Recap
+Video chapters: 0:00 Intro · 0:10 Overview · 0:47 All or nothing · 1:12 The demo: orders with a CHECK · 1:36 The trap: XACT_ABORT OFF · 2:00 Half an order was saved · 2:21 SET XACT_ABORT ON · 2:47 The pattern: TRY, CATCH, THROW · 3:21 Nothing left behind · 3:43 XACT_STATE values · 4:11 Trap 2: re-raising with RAISERROR · 4:36 THROW re-raises the original · 5:05 Your own errors · 5:31 Advanced: limits and retries · 6:13 Advanced: versions · 6:40 Common mistakes · 7:04 Recap
 
 ## License
 

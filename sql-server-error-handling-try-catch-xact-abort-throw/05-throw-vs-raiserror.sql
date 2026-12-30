@@ -1,7 +1,7 @@
 /* 05-throw-vs-raiserror.sql
    Shows:    THROW re-raises the original error, RAISERROR doesn't; raising your own errors.
    Requires: SQL Server 2012+, or Azure SQL Database / Managed Instance
-   Video:    4:55
+   Video:    4:11
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.

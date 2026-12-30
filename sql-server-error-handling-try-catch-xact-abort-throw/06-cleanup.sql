@@ -1,7 +1,7 @@
 /* 06-cleanup.sql
    Shows:    delete the half-saved order and reset XACT_ABORT.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    5:55
+   Video:    5:05
 
    Run the scripts in order, in a test database. Several statements fail
    ON PURPOSE; the comment above each says which error to expect.
