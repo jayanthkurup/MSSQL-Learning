@@ -1,7 +1,7 @@
 /* 01-setup-products.sql
    Shows:    the Stock schema: three products and an empty price audit table.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:24
+   Video:    1:19
 
    Run the scripts in order, in a test database: each Expected comment
    assumes the scripts before it ran once. 01 rebuilds the Stock schema.

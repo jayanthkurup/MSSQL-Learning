@@ -1,7 +1,7 @@
 /* 06-delete-output.sql
    Shows:    DELETE ... OUTPUT deleted: the rows you removed.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    4:16
+   Video:    3:52
 
    Run the scripts in order, in a test database: each Expected comment
    assumes the scripts before it ran once. 01 rebuilds the Stock schema.

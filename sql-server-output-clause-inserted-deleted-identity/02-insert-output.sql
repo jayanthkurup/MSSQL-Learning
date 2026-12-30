@@ -1,7 +1,7 @@
 /* 02-insert-output.sql
    Shows:    INSERT ... OUTPUT inserted: the new rows with their identity values.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:58
+   Video:    1:46
 
    Run the scripts in order, in a test database: each Expected comment
    assumes the scripts before it ran once. 01 rebuilds the Stock schema.

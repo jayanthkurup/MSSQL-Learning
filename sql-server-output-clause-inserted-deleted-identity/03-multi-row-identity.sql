@@ -1,7 +1,7 @@
 /* 03-multi-row-identity.sql
    Shows:    a multi-row insert: SCOPE_IDENTITY() returns one ID, OUTPUT INTO a table variable gets them all.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    2:31
+   Video:    2:17
 
    Run the scripts in order, in a test database: each Expected comment
    assumes the scripts before it ran once. 01 rebuilds the Stock schema.

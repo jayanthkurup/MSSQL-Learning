@@ -1,7 +1,7 @@
 /* 05-output-into-audit.sql
    Shows:    OUTPUT INTO an audit table: the change and its record in one statement.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    3:43
+   Video:    3:23
 
    Run the scripts in order, in a test database: each Expected comment
    assumes the scripts before it ran once. 01 rebuilds the Stock schema.
