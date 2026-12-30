@@ -1,7 +1,7 @@
 /* 07-cross-apply-values.sql
    Shows:    CROSS APPLY (VALUES ...): unpivot and keep the NULLs.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    4:38
+   Video:    4:04
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.

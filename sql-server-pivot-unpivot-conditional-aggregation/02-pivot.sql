@@ -1,7 +1,7 @@
 /* 02-pivot.sql
    Shows:    PIVOT on a derived table: quarters become columns, gaps are NULL.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    1:46
+   Video:    1:36
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.

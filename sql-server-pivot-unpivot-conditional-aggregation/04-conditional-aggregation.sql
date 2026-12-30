@@ -1,7 +1,7 @@
 /* 04-conditional-aggregation.sql
    Shows:    SUM(CASE ...): the same report, with zeros and a total.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    2:50
+   Video:    2:31
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.

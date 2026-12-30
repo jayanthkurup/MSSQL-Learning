@@ -1,7 +1,7 @@
 /* 05-several-aggregates.sql
    Shows:    COUNT(CASE ...) and SUM(CASE ...) side by side.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    3:31
+   Video:    3:06
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.

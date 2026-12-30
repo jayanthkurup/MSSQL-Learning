@@ -1,7 +1,7 @@
 /* 01-setup-sales-and-targets.sql
    Shows:    the #Sales (ten sales) and #Targets (one column per quarter) temp tables.
    Requires: SQL Server 2008+, or Azure SQL Database / Managed Instance
-   Video:    1:15
+   Video:    1:09
 
    Creates the temp tables the other scripts use. They belong to this
    session: run 02 to 08 in the SAME query window.

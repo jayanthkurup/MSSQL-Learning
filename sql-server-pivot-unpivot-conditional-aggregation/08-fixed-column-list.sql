@@ -1,7 +1,7 @@
 /* 08-fixed-column-list.sql
    Shows:    a new value is silently left out of a PIVOT's fixed column list.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    5:07
+   Video:    4:28
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.

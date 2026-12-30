@@ -1,7 +1,7 @@
 /* 03-pivot-trap-extra-columns.sql
    Shows:    PIVOT straight on the table: every other column is grouped on.
    Requires: SQL Server 2005+, or Azure SQL Database / Managed Instance
-   Video:    2:17
+   Video:    2:03
 
    Uses the temp tables from 01-setup-sales-and-targets.sql, which
    belong to one session: run 01 first, in the SAME query window.
